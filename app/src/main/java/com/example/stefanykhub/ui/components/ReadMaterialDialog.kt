@@ -336,10 +336,6 @@ fun ReadMaterialDialog(
                                     Spacer(modifier = Modifier.height(4.dp))
                                     Text(
                                         text = """
-                                            // ПНУ • Дисципліна: ${item.subject}
-                                            // Тема: ${item.title}
-                                            // Автор: ${item.teacher}
-                                            
                                             fun main() {
                                                 println("Здача роботи '${item.title}'")
                                                 println("Курс: ${item.course}, Семестр: ${item.semester}")
@@ -528,9 +524,7 @@ fun DocumentWebViewer(
             <li>Реалізація практичних завдань та перевірка результатів.</li>
           </ol>
 
-          <div class="code-box">// Завдання з дисципліни: $subject
-// Автор: $teacher
-fun processAssignment() {
+          <div class="code-box">fun processAssignment() {
     println("Тема: $title")
 }</div>
 
